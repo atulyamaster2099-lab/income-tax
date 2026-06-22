@@ -1,0 +1,35 @@
+details{
+    margin:15px 0;
+    border:1px solid #ddd;
+    border-radius:8px;
+    background:white;
+}
+
+summary{
+    padding:15px;
+    background:#003366;
+    color:white;
+    cursor:pointer;
+    font-size:18px;
+    font-weight:bold;
+}
+
+details div,
+details p,
+details ul,
+details table,
+details h2,
+details h3{
+    padding-left:20px;
+    padding-right:20px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th,td{
+    padding:10px;
+    border:1px solid #ccc;
+}

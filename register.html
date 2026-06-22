@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register - Income Tax Portal</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+}
+
+.header{
+    background:#003366;
+    color:white;
+    padding:15px 30px;
+}
+
+.header a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+}
+
+.container{
+    max-width:1000px;
+    margin:30px auto;
+    background:white;
+    padding:40px;
+    border-radius:10px;
+    box-shadow:0 0 15px rgba(0,0,0,0.1);
+}
+
+.page-title{
+    color:#003366;
+    margin-bottom:20px;
+}
+
+.steps{
+    display:flex;
+    justify-content:space-between;
+    margin:40px 0;
+}
+
+.step{
+    text-align:center;
+    flex:1;
+}
+
+.circle{
+    width:45px;
+    height:45px;
+    background:#003366;
+    color:white;
+    border-radius:50%;
+    margin:auto;
+    line-height:45px;
+    font-weight:bold;
+}
+
+.step p{
+    margin-top:10px;
+    font-size:14px;
+}
+
+.info-box{
+    background:#eef4ff;
+    padding:20px;
+    border-radius:8px;
+    margin-bottom:30px;
+}
+
+.info-box h2{
+    color:#003366;
+    margin-bottom:10px;
+}
+
+.mandatory{
+    color:red;
+    margin-bottom:20px;
+}
+
+.form-section{
+    margin-top:20px;
+}
+
+label{
+    display:block;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+select,
+input{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:15px;
+}
+
+.pan-row{
+    display:flex;
+    gap:10px;
+    margin-top:20px;
+}
+
+.pan-row input{
+    flex:1;
+}
+
+.validate-btn{
+    background:#003366;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.action-buttons{
+    margin-top:30px;
+    display:flex;
+    gap:10px;
+}
+
+.continue-btn{
+    background:#003366;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.cancel-btn{
+    background:white;
+    color:#003366;
+    border:1px solid #003366;
+    padding:12px 25px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.register-icon{
+    text-align:center;
+    margin-top:40px;
+}
+
+.register-icon img{
+    width:120px;
+}
+
+.description{
+    margin-top:20px;
+    line-height:1.7;
+    color:#444;
+}
+
+</style>
+</head>
+<body>
+
+<div class="header">
+    <a href="index.html">Home</a>
+</div>
+
+<div class="container">
+
+<h1 class="page-title">
+Register
+</h1>
+
+<div class="steps">
+
+<div class="step">
+<div class="circle">1</div>
+<p>Get Started</p>
+</div>
+
+<div class="step">
+<div class="circle">2</div>
+<p>Fill Details</p>
+</div>
+
+<div class="step">
+<div class="circle">3</div>
+<p>Verify Details</p>
+</div>
+
+<div class="step">
+<div class="circle">4</div>
+<p>Secure Your Account</p>
+</div>
+
+</div>
+
+<div class="info-box">
+
+<h2>
+Register and find all your tax data in a single secure platform!
+</h2>
+
+<p class="mandatory">
+* Indicates mandatory fields
+</p>
+
+</div>
+
+<h2>
+Let's Get Started
+</h2>
+
+<div class="form-section">
+
+<label>
+Register as
+</label>
+
+<select>
+
+<option>
+Individuals / Hindu Undivided Family / Company / Trust / Local Authority / Artificial Juridical Person / Firm / Limited Liability Partnership / Association Of Persons / Political Party / Government / Body Of Individuals
+</option>
+
+</select>
+
+<div class="pan-row">
+
+<input
+type="text"
+placeholder="Enter PAN Number"
+maxlength="10">
+
+<button class="validate-btn">
+Validate
+</button>
+
+</div>
+
+</div>
+
+<div class="action-buttons">
+
+<button class="continue-btn">
+Continue
+</button>
+
+<button class="cancel-btn">
+Cancel
+</button>
+
+</div>
+
+<div class="register-icon">
+
+<h2 style="margin-bottom:20px;">
+📋 Register
+</h2>
+
+</div>
+
+<div class="description">
+
+Individuals / Hindu Undivided Family / Company / Trust /
+Local Authority / Artificial Juridical Person /
+Firm / Limited Liability Partnership /
+Association Of Persons /
+Political Party /
+Government /
+Body Of Individuals
+
+</div>
+
+</div>
+
+</body>
+</html>
+```

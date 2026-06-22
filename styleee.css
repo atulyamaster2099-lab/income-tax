@@ -1,0 +1,35 @@
+.download-buttons{
+    margin:20px;
+}
+
+details{
+    margin-bottom:15px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    background:white;
+}
+
+summary{
+    padding:15px;
+    cursor:pointer;
+    font-weight:bold;
+    background:#003366;
+    color:white;
+}
+
+.content{
+    padding:20px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table,th,td{
+    border:1px solid #ccc;
+}
+
+th,td{
+    padding:10px;
+}

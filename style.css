@@ -1,0 +1,31 @@
+.login{text-align: right;}
+.login button{margin-left: 10px;}
+.nav{background-color: darkblue;padding:10px 20px;}
+.nav button{margin-right: 70px;background-color: darkblue;color: white;border-radius: 6px;}
+.announcmentpart{border: 3px darkorange;}
+.quicklinkbuttons{display: flex;flex-wrap:wrap;gap:15px}
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 138px;
+
+    background: white;
+
+    border-bottom: 1px solid #ddd;
+
+
+    align-items: center;
+
+    padding: 0 40px;
+
+    box-sizing: border-box;
+    .help-center{
+    max-width:1200px;
+    margin:40px auto;
+    padding:20px;
+}
+}
+
